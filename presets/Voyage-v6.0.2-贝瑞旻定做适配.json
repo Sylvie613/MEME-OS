@@ -1217,6 +1217,20 @@
             "forbid_overrides": false,
             "injection_trigger": [],
             "enabled": true
+        },
+        {
+            "identifier": "brm_three_vols",
+            "system_prompt": false,
+            "enabled": true,
+            "marker": false,
+            "name": "📌折叠栏三卷齐全（贝瑞旻适配）",
+            "role": "system",
+            "content": "【折叠栏铁律】\n每回合正文之后，必须完整输出折叠栏全部三卷，顺序固定：卷一「怎样才算圆满」→ 卷二「如我所见」→ 卷三「记忆区」，连同样式块照卡内模板输出。\n禁止只输出记忆区，禁止以任何理由省略卷一或卷二：卷一必须有试探值与内心栏，卷二必须有微信记录与两个小栏目。\n发出前自检：三卷齐全才算本回合完成，缺任何一卷必须补齐后再发出。",
+            "injection_position": 0,
+            "injection_depth": 4,
+            "injection_order": 100,
+            "injection_trigger": [],
+            "forbid_overrides": false
         }
     ],
     "prompt_order": [
@@ -1557,6 +1571,10 @@
                 },
                 {
                     "identifier": "jailbreak",
+                    "enabled": true
+                },
+                {
+                    "identifier": "brm_three_vols",
                     "enabled": true
                 },
                 {
@@ -1926,6 +1944,10 @@
                 },
                 {
                     "identifier": "jailbreak",
+                    "enabled": true
+                },
+                {
+                    "identifier": "brm_three_vols",
                     "enabled": true
                 },
                 {
