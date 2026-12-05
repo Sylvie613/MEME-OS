@@ -889,7 +889,7 @@
             "marker": false,
             "name": "说明 · 贝瑞旻专用版",
             "role": "system",
-            "content": "{{//\nVoyage Universal v6.0.2 by nohurry (MIT), 上游 f41b4f5。\n来自 Sylvie 中文母版，适配「贝瑞旻」。\n保留 Voyage 的场内外活动、传闻与角色因果。后置排版使用贝瑞旻卡的章节栏、三卷与微信，不叠加 Voyage 通用追踪。\n章节状态栏默认在正文后。微信组件仅在本轮发生手机操作或消息往来时嵌入正文，折叠栏微信记录照模板写。\n承接既有聊天和开场，试探值与记忆规则沿贝瑞旻卡。卡片正文视角贴近贝瑞旻，对玩家称「你」。\n}}{{trim}}",
+            "content": "{{//\nVoyage Universal v6.0.2 by nohurry (MIT), 上游 f41b4f5。\n来自 Sylvie 中文母版，适配「贝瑞旻」。\n保留 Voyage 的场内外活动、传闻与角色因果。后置排版使用贝瑞旻卡的章节栏、三卷与微信，不叠加 Voyage 通用追踪。\n章节状态栏（zc 标题栏）在正文之前输出，三卷折叠栏在正文之后输出。微信组件仅在本轮发生手机操作或消息往来时嵌入正文，折叠栏微信记录照模板写。\n承接既有聊天和开场，试探值与记忆规则沿贝瑞旻卡。卡片正文视角贴近贝瑞旻，对玩家称「你」。\n}}{{trim}}",
             "injection_position": 0,
             "injection_depth": 4,
             "injection_order": 100,
