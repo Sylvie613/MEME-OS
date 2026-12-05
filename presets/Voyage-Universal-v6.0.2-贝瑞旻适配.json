@@ -1161,6 +1161,20 @@
             "injection_order": 100,
             "injection_trigger": [],
             "forbid_overrides": false
+        },
+        {
+            "identifier": "brm_word_count",
+            "system_prompt": false,
+            "enabled": true,
+            "marker": false,
+            "name": "📏字数要求（贝瑞旻适配）",
+            "role": "system",
+            "content": "## 字数要求（最高优先级）\n每次回复的【正文】部分（不含状态栏、折叠栏、HTML 组件）字数必须在 1500–2000 字之间。\n严禁简写、概括剧情或跳过场景；用完整的动作、对话、感官与心理描写把篇幅写足。若觉得要写短了，就深入当前场景继续展开，而不是提前收尾。",
+            "injection_position": 0,
+            "injection_depth": 4,
+            "injection_order": 100,
+            "injection_trigger": [],
+            "forbid_overrides": false
         }
     ],
     "prompt_order": [
@@ -1254,7 +1268,7 @@
                 },
                 {
                     "identifier": "53356bf8-beca-4d15-9db5-56508089fecf",
-                    "enabled": false
+                    "enabled": true
                 },
                 {
                     "identifier": "ee293bd0-47ed-422c-a094-1a72b6d5ace9",
@@ -1538,6 +1552,10 @@
                 },
                 {
                     "identifier": "ffe17d17-a0a6-420c-aec4-2dc7d9b5ba22",
+                    "enabled": true
+                },
+                {
+                    "identifier": "brm_word_count",
                     "enabled": true
                 }
             ]
